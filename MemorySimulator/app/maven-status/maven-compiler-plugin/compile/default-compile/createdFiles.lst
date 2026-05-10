@@ -1,0 +1,9 @@
+com\example\memory_assginment\MemorySimulator.class
+module-info.class
+com\example\memory_assginment\Launcher.class
+com\example\memory_assginment\MemorySimulator$MemView.class
+com\example\memory_assginment\MemorySimulator$Segment.class
+com\example\memory_assginment\MemorySimulator$Process.class
+com\example\memory_assginment\HelloApplication.class
+com\example\memory_assginment\MemorySimulator$Block.class
+com\example\memory_assginment\HelloController.class
